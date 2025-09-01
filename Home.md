@@ -4,7 +4,7 @@ The wiki is in development.
 1. [Installation and First Steps](https://github.com/josephbburg/mantis-wiki/wiki/Installation-and-First-Steps)
 
 # Node types
-2. [xForm Nodes](xForm nodes)
+2. [xForm Nodes](https://github.com/josephbburg/mantis-wiki/wiki/xForm-Nodes)
 3. [Link and Deformer Nodes](Link and Deformer Nodes)
 4. Math Nodes
 5. Matrix and Vector Nodes
