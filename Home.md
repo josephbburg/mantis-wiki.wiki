@@ -1,12 +1,12 @@
 This is the Homepage for the Mantis Rigging Nodes Github Wiki.
 The wiki is in development.
 
-[Installation and First Steps]
+[Installation and First Steps](https://github.com/josephbburg/mantis-wiki/wiki/Installation-and-First-Steps)
 
 Node types
 
-[xForm Nodes](https://github.com/josephbburg/mantis/-/wikis/xForm%20nodes)
-[Link and Deformer Nodes](https://github.com/josephbburg/mantis/-/wikis/Link%20and%20Deformer%20Nodes)
+[xForm Nodes](https://github.com/josephbburg/mantis/mantis-wiki/wiki/xForm%20nodes)
+[Link and Deformer Nodes](https://github.com/josephbburg/mantis-wiki/wiki/Link%20and%20Deformer%20Nodes)
 Math Nodes
 Matrix and Vector Nodes
 Other Utility Nodes
