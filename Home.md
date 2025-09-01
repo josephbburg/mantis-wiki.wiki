@@ -1,7 +1,7 @@
 TThis is the Homepage for the Mantis Rigging Nodes Gitlab Wiki.
 
 The wiki is in development.
-1. [Installation and First Steps](Installation and First Steps)
+1. [Installation and First Steps](https://github.com/josephbburg/mantis-wiki/wiki/Installation-and-First-Steps)
 
 # Node types
 2. [xForm Nodes](xForm nodes)
