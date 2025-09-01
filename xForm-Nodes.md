@@ -96,12 +96,12 @@ Bone Node inputs are separated into a few categories:
  - Hide
 
 
-###Geometry Object
+### Geometry Object
 The Geometry Object node represents an ordinary Blender object with some geometry (such as a curve or mesh), or an empty if it has no input in its Geometry socket.
 
-###Object Instance
+### Object Instance
 An Object Instance Node is like a Geometry Object node, except it is an instance of an existing object, spawned with Geometry Nodes.
 
-###Curve Pin
+### Curve Pin
 The Curve Pin node creates an xForm that represents the exact location, rotation, and scale on a
 curve object at a specific spline and factor (along the spline). It creates an Empty with a pre-configured constraint setup.
