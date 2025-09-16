@@ -1,11 +1,10 @@
 # Creating your first Mantis tree
 With Mantis you can generate Blender-native rigs via a Mantis Node Graph.
 
+<img width="229" height="50" alt="image" src="https://github.com/user-attachments/assets/97569b3f-828d-4b85-8c2b-cf4ca8dc4f63" />
 Open a Rigging Nodes editor area, this is where you can create and generate rigs
-
 (⚠️ rigs cannot be generated in the Rigging Nodes Schema area ⚠️)
 
-<img width="229" height="50" alt="image" src="https://github.com/user-attachments/assets/97569b3f-828d-4b85-8c2b-cf4ca8dc4f63" />
 
 Like in the Material or Geometry Node editors, the Node menu of this editor is where you can create new nodes from. Create an Armature node (Node menu > Add > Transform > Armature). Mantis will automatically run when you change the Mantis Tree, placing the Armature node will create an armature of matching name in the active scene collection (Mantis will always output into the active scene collection). If you wish to regenerate the Mantis Tree manually or even turn off Live Updates, which may be demanding for large trees, you can navigate to sidetab > Mantis tab > Active Tree panel.
 
