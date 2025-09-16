@@ -20,4 +20,4 @@ Create an Bone node (Node menu > Add > Transform > Bone). ⚠️ You must give t
 Create a Meta-Rig node (Node menu > Add > Matrix > Meta-Rig), it's at the top of the list but do explore the rest later. Assign an existing armature to be your metarig and select a bone from it, connect the Matrix socket to the Bone node's Matrix socket and then you should have this:
 <img width="727" height="513" alt="image" src="https://github.com/user-attachments/assets/997443b7-d738-4526-933d-5ccc07177a64" />
 
-⚠️ If you should ever find your graph isn't generating with up-to-date matrices or isn't beehaving as expected, try manually clearing the cache (Mantis sidebar tab > Active Tree > Clear Node Tree Cache) ⚠️
+⚠️ If you should ever find your graph isn't generating with up-to-date matrices or isn't behaving as expected, try manually clearing the cache (Mantis sidebar tab > Active Tree > Clear Node Tree Cache) ⚠️
