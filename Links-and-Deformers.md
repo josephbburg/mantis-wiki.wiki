@@ -72,7 +72,7 @@ Armature Deform nodes have the following inputs:
         -   Automatic (Heat)
             -    Blender's automatic weighting.
         -   Copy from object
-            -    Uses a data transfer modifier to copy all vertex groups from another object with nearest face interpolated mapping.
+            -    Uses a data transfer modifier to copy all vertex groups from another object mapped by nearest face interpolated.
 
 #### Hook Deform
 
