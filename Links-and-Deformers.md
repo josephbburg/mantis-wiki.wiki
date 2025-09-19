@@ -54,7 +54,7 @@ Represents an Armature constraint (not an armature object or modifier).
 ### Deformer Nodes
 
 #### Armature Deform
-Represents an Armature modifier (not an armature object or constraint) which deforms a object's mesh using an armature object.
+Represents an Armature modifier (not an armature object or constraint) which deforms an object's mesh using an armature object.
 
 Armature Deform nodes have the following inputs:
 - **Armature Object**
