@@ -1,6 +1,6 @@
 ### xForm Nodes
 
-The first main category of nodes is Transform Nodes (shortened to **xForm** ).
+The first main category of nodes is xForm Nodes. xForm is short for "transform" and is essentially a thing that has a matrix: a bone, an armature object, a mesh object, a curve object, an empty object, etc.
 There are three kinds of xForm Nodes.
 
 #### Armature Node
