@@ -13,7 +13,6 @@ The wiki is in development.
 8. Schema Nodes
 
 # Using Mantis
-- [Getting Started](https://github.com/josephbburg/mantis-wiki/wiki/Getting-Started)
 - Using Metarigs
 - Building Components
 - Working with Curves
