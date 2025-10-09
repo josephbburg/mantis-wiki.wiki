@@ -1,0 +1,1 @@
+[Schema Bone Chain](../blob/main/Examples/Schema%20Bone%20Chain.blend)
