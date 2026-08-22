@@ -1,5 +1,3 @@
-The key idea is flexibility and reusability. Mantis aims to replicate everything you can do with manual rigging, but in a node-based, declarative, and infinitely repeatable way. Once you’ve built a rigging mechanism in Mantis, you can reuse it across projects or expand it into more complex rigs without starting from scratch.
-
 # Declarative Rigging: Thinking Top-to-Bottom
 
 One of the most important shifts when working in Mantis is understanding that it operates in a declarative way.
