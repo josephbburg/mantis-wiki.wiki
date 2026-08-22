@@ -15,9 +15,9 @@ This section is here to help you get started with mantis, understand some of the
 
 # Node Overview
 This section is here to provide a quick overview of the nodes available in rigging nodes by category; how they generally work, and what they are used for. 
-1. [Quick Node Socket Guide](https://github.com/josephbburg/mantis-wiki/wiki/Socket-Overview)
-2. [Simple Data Inputs/Outputs](https://github.com/josephbburg/mantis-wiki/wiki/Node-Overview)
-3. [Grouping nodes](https://github.com/josephbburg/mantis-wiki/wiki/Node-Overview#array-inputsoutputs)
+1. [Mantis Node Socket Guide](https://github.com/josephbburg/mantis-wiki/wiki/Socket-Overview)
+2. [Mantis Nodes Overview](https://github.com/josephbburg/mantis-wiki/wiki/Node-Overview)
+3. [Creating Custom Node Groups](https://github.com/josephbburg/mantis-wiki/wiki/Custom-Node-Groups)
 
 ## Node Directory
 For an extensive, more verbose guide for every single node available in Mantis Rigging Nodes, go to [Node Directory](https://github.com/josephbburg/mantis-wiki/wiki/Node-Directory)
