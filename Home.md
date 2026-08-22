@@ -8,22 +8,38 @@ The key idea is flexibility and reusability. Mantis aims to replicate everything
 The wiki is in development.
 
 # Guide Reference Pages
-1. [Installation Guide](https://github.com/josephbburg/mantis-wiki/wiki/Installation-and-First-Steps)
-2. [Getting Started & Core Concepts]()
+This section is here to help you get started with mantis, understand some of the underlining philosophies at work, and provide demonstrations of what can be done with Mantis Rigging Nodes.
+1. [Installation Guide](https://github.com/josephbburg/mantis-wiki/wiki/Installation-Guide)
+2. [Getting Started & Core Concepts](https://github.com/josephbburg/mantis-wiki/wiki/Getting-Started-&-Core-Concepts)
 3. [Example Files](https://github.com/josephbburg/mantis-wiki/wiki/Example-Files)
 
-# Node types
-3. [xForm Nodes](https://github.com/josephbburg/mantis-wiki/wiki/xForm-Nodes)
-4. [Link and Deformer Nodes](https://github.com/josephbburg/mantis-wiki/wiki/Links-and-Deformers)
-5. Math Nodes
-6. Matrix and Vector Nodes
-7. Other Utility Nodes
-8. Group Nodes
-9. Schema Nodes
+# [Node Overview](https://github.com/josephbburg/mantis-wiki/wiki/Node-Overview)
+This section is here to provide a quick overview of the nodes available in rigging nodes by category; how they generally work, and what they are used for. 
+1. [Quick Node Socket Guide](https://github.com/josephbburg/mantis-wiki/wiki/Node-Overview#node-socket-guide)
+2. [Simple Data Inputs/Outputs](https://github.com/josephbburg/mantis-wiki/wiki/Node-Overview#simple-data-io)
+3. [xForm/Object Nodes](https://github.com/josephbburg/mantis-wiki/wiki/Node-Overview#xform-nodes)
+4. [Relationship and Constraints](https://github.com/josephbburg/mantis-wiki/wiki/Node-Overview#relationships-and-constraints)
+5. [Driver Nodes](https://github.com/josephbburg/mantis-wiki/wiki/Node-Overview#driver-nodes)
+6. [Property Nodes](https://github.com/josephbburg/mantis-wiki/wiki/Node-Overview#property-nodes)
+7. [fCurve Nodes](https://github.com/josephbburg/mantis-wiki/wiki/Node-Overview#fcurve-nodes)
+8. [Collection Nodes](https://github.com/josephbburg/mantis-wiki/wiki/Node-Overview#collection-nodes)
+9. [Color Set Nodes](https://github.com/josephbburg/mantis-wiki/wiki/Node-Overview#color-set-nodes)
+10. [Curves](https://github.com/josephbburg/mantis-wiki/wiki/Node-Overview#curve-nodes)
+11. [Deformers](https://github.com/josephbburg/mantis-wiki/wiki/Node-Overview#deformers)
+12. [Morph Targets](https://github.com/josephbburg/mantis-wiki/wiki/Node-Overview#morph-targets)
+13. [Geometry](https://github.com/josephbburg/mantis-wiki/wiki/Node-Overview#geometry)
+14. [Array Inputs/Outputs](https://github.com/josephbburg/mantis-wiki/wiki/Node-Overview#arrays)
+15. [Grouping nodes](https://github.com/josephbburg/mantis-wiki/wiki/Node-Overview#node-groups)
+16. [Node Schemas](https://github.com/josephbburg/mantis-wiki/wiki/Node-Overview#schemas)
 
-# Using Mantis
+## Node Directory
+For an extensive, more verbose guide for every single node available in Mantis Rigging Nodes, go to [Node Directory](https://github.com/josephbburg/mantis-wiki/wiki/Node-Directory)
+
+# Mantis Use Guide
+This guide section focuses on taking the individual nodes, as explained above, and combining them together to produce a system: utilizing Mantis Nodes at full capacity.
 - Using Metarigs
 - Building Components
+- Building Schemas
 - Working with Curves
 
 
