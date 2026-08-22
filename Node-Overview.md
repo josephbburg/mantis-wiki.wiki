@@ -33,8 +33,12 @@ Mantis rigging nodes utilizes many of the same standards as Blender's other node
 # Node Function Overview
 This section will provide an overview of the types of nodes that handle or represent the datatypes shown above. The segments below ill provide visual examples of the nodes, hat they are generally used foor, and provide links to pages for more detailed usage of the nodes in context.
 ## Simple Data Input/Output
-## Quick Node Socket Guide
-## Simple Data Inputs/Outputs
+### Booleans
+### Integers
+### Floats
+### Strings
+### Vectors
+### Matricies
 ## xForm/Object Nodes
 ## Relationship and Constraints
 ## Driver Nodes
@@ -47,6 +51,6 @@ This section will provide an overview of the types of nodes that handle or repre
 ## Morph Targets
 ## Geometry
 ## Array Inputs/Outputs
-# Custom Nodes
-## Grouping nodes
+# Custom Node Groupings
+## Node Groups
 ## Node Schemas
