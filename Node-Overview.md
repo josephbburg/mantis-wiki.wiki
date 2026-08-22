@@ -1,4 +1,4 @@
-# Quick Node Sockets Overview
+# Node Sockets Overview
 Mantis rigging nodes utilizes many of the same standards as Blender's other node editing workspaces in terms of color choice for data types and connection types via shapes. For the sake of a comprehensive guide, the following list will quickly cover the color coordination of datatypes and shapes used in Mantis Rigging Node sockets and any conflicts between the two, using the same color descriptions as used by Blender's documentation:
 
 - Matrix: Sea Green `(Conflict)`
@@ -29,28 +29,3 @@ Mantis rigging nodes utilizes many of the same standards as Blender's other node
 - Float: Light Grey
 - Vector: Slate Blue
 - Keyframe: Azure blue
-
-# Node Function Overview
-This section will provide an overview of the types of nodes that handle or represent the datatypes shown above. The segments below ill provide visual examples of the nodes, hat they are generally used foor, and provide links to pages for more detailed usage of the nodes in context.
-## Simple Data Input/Output
-### Booleans
-### Integers
-### Floats
-### Strings
-### Vectors
-### Matricies
-## xForm/Object Nodes
-## Relationship and Constraints
-## Driver Nodes
-## Property Nodes
-## fCurve Nodes
-## Collection Nodes 
-## Color Set Nodes
-## Curves
-## Deformers
-## Morph Targets
-## Geometry
-## Array Inputs/Outputs
-# Custom Node Groupings
-## Node Groups
-## Node Schemas
